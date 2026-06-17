@@ -1,0 +1,20 @@
+.admin {
+  min-height: 100vh;
+  background: var(--black);
+  color: var(--ink-white);
+}
+
+.admin-header {
+  background: var(--charcoal);
+  padding: 2rem 5%;
+  border-bottom: 2px solid var(--blood-red);
+}
+
+.admin-content {
+  padding: 3rem 5%;
+}
+
+.back-link {
+  color: var(--blood-red);
+  text-decoration: none;
+}
